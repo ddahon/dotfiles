@@ -1,0 +1,17 @@
+shell-integration-features = ssh-terminfo
+cursor-style = block
+shell-integration-features = no-cursor
+font-family = FiraCode Nerd Font
+
+# Theme
+background-image = /home/doryan/ricing/terminal_background
+background = #17221b
+foreground = #c8dde0
+background-image-opacity = 0.01
+background-image-fit = cover
+window-decoration = false
+
+# Pull accent colors from the image
+palette = 4=#4ec8cc
+palette = 6=#89cdd4
+palette = 7=#c8dde0
